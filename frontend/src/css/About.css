@@ -1,0 +1,191 @@
+.about-wrapper {
+  background-color: #fffdf9; /* Light textured background from reference */
+  padding: 100px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-main-section {
+  display: flex;
+  max-width: 1200px;
+  gap: 50px;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.about-content {
+  flex: 1;
+  text-align: left;
+}
+
+.about-subtitle {
+  font-size: 2.5rem;
+  color: #1a1c23;
+  margin-bottom: 5px;
+  font-weight: 800;
+}
+
+.gold-text-small {
+  color: #feca57;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.about-description {
+  color: #555;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+/* Image Styling to match reference */
+.about-image-wrapper {
+  flex: 1;
+  position: relative;
+}
+
+.chef-image {
+  width: 100%;
+  height: 500px;
+  background: url('https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=800&q=80') center/contain no-repeat;
+  /* Use an image of a smiling chef holding bread to match your photo */
+}
+
+.floating-spice-bowl {
+  position: absolute;
+  top: 0;
+  left: -50px;
+  width: 150px;
+  height: 150px;
+  background: url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=300&q=80') center/cover;
+  border-radius: 50%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* --- Feature Cards Section --- */
+
+/* --- COMPACT FEATURES GRID --- */
+/* --- CLEANED & COMPACT FEATURES GRID --- */
+.features-grid {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  max-width: 850px; /* Snug fit, no extra side space */
+  margin: 30px auto;
+  padding: 0 10px;
+}
+
+.feature-card {
+  flex: 1;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #1a1c23; /* Dark premium base for better contrast */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(254, 202, 87, 0.1); /* Subtle gold border */
+  position: relative;
+}
+
+/* --- THE ATTRACTION: HOVER EFFECT --- */
+.feature-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  border-color: #feca57; /* Border lights up on hover */
+  box-shadow: 0 15px 40px rgba(254, 202, 87, 0.15);
+}
+
+.feature-top {
+  padding: 25px 10px; /* Tight vertical space */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  background: transparent;
+}
+
+/* --- IMAGE STYLING --- */
+.feature-img-box {
+  width: 75px; 
+  height: 75px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #feca57;
+  background: #252830;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover .feature-img-box {
+  transform: rotate(5deg) scale(1.1);
+  box-shadow: 0 0 15px rgba(254, 202, 87, 0.5); /* Image glows on hover */
+}
+
+.feature-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* --- TEXT STYLING --- */
+.feature-top p {
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.75rem; 
+  letter-spacing: 1.5px;
+  margin: 0;
+  text-transform: uppercase;
+  line-height: 1.3;
+  transition: color 0.3s ease;
+}
+
+.feature-card:hover p {
+  color: #feca57; /* Text turns gold on hover */
+}
+
+/* --- SLIM GOLD ACCENT --- */
+.feature-bottom {
+  background: linear-gradient(90deg, #feca57, #ff9f43); /* Gradient for extra pop */
+  height: 5px;
+  width: 100%;
+  margin-top: auto; /* Keeps it at the very bottom */
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 768px) {
+  .features-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+  .feature-card {
+    width: 280px;
+  }
+}
+
+/* --- MOBILE COMPRESSION --- */
+@media (max-width: 768px) {
+  .features-grid {
+    flex-wrap: wrap; /* Stacks on small screens */
+    justify-content: center;
+  }
+  .feature-card {
+    min-width: 200px;
+    margin-bottom: 10px;
+  }
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 950px) {
+  .about-main-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-content { text-align: center; }
+  .features-grid { flex-direction: column; }
+}
